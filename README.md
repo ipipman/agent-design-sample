@@ -1,1 +1,0 @@
-# agent-design-sample
